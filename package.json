@@ -4,6 +4,6 @@
   "private": true,
   "type": "module",
   "scripts": {"test":"vitest run","dev":"wrangler dev","deploy":"wrangler deploy","typecheck":"tsc --noEmit"},
-  "dependencies": {"@aws-sdk/client-s3":"^3.1197.0","gtfs-realtime-bindings":"^1.1.1","parquetjs-lite":"^0.8.7"},
+  "dependencies": {"@aws-sdk/client-s3":"^3.1197.0","gtfs-realtime-bindings":"^3.0.0","parquetjs-lite":"^0.8.7"},
   "devDependencies": {"@cloudflare/workers-types":"^5.20261223.1","@types/node":"^26.6.12","typescript":"^7.1.2","vitest":"^5.1.2","wrangler":"^4.177.0"}
 }
